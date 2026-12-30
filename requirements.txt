@@ -1,0 +1,5 @@
+# Runtime: standard library only (urllib, sqlite3, argparse, csv, json).
+# No third-party runtime dependencies.
+
+# Dev / tests:
+#   pytest>=7.0
